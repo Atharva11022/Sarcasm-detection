@@ -5,3 +5,5 @@ __pycache__/
 *.class
 db.sqlite3
 *.h5
+*.h5
+*.json
