@@ -1,2 +1,21 @@
-A Sarcasm Detection System is a computational model designed to identify sarcastic statements in text or speech. The system typically employs natural language processing techniques and machine learning algorithms to analyze the linguistic features and contextual cues of the input text or speech and classify it as either sarcastic or not. Some common features used by such systems include the use of exaggerated or contradictory language, irony, and sentiment polarity. The development of effective sarcasm detection systems has significant applications in fields such as social media analysis, customer service, and sentiment analysis.During the past few years, there has been a lot of increase  in  opinionated  textual  data  in  social  media over the Internet. Sentiment Analysis is used to analyze the opinionated  text.It  helps us  to  understand (text)  the emotion behind the writer. It is facing many challenges and Sarcasm detection is one of the major challenges in it. Sarcasm  is the  unconventional  way  of conveying  a message  which  conflicts with the context.It can  lead to  a state  of  ambiguity.The motivation for developing a sarcasm detection system lies in the need to improve the accuracy of natural language processing and sentiment analysis applications.
-In this we have use news headlines dataset and in that first we have done data preprocessing.In data preprocessing it includes like loading dataset into pandas dataframe and various data cleaning techniques such as removing special characters, converting text to lowercase, and removing stop words were applied to the text data. The preprocessed dataset was then used for training the machine learning model.The pre-trained GloVe word embeddings were used to represent words as dense vectors. The word embeddings were loaded into the system, and each word in the preprocessed dataset was replaced with its corresponding word vector. This resulted in a numerical representation of the text data that could be used as input to the machine learning model.Several classification algorithms such as Logistic Regression, Support Vector Machine, and Random Forest were experimented with, and the best-performing model was selected based on evaluation metrics such as accuracy, precision, recall, and F1-score.The trained machine learning model was integrated into the Django web application. The user input from the web interface was processed, and the text data was preprocessed and fed into the trained model for sarcasm detection. The output of the model was then rendered on the web page to display the sarcasm detection results to the user.
+# 🎭 Context-Aware Sarcasm Detection Engine
+
+A specialized text classification model integrated with a Django REST backend to detect sarcasm in news headlines, explicitly addressing ambiguity challenges in standard sentiment analysis.
+
+### 🧠 Architecture & Approach
+* **Data Processing:** Engineered robust preprocessing pipelines to clean and tokenize news headline datasets, removing noise and standardized text encodings.
+* **Feature Extraction:** Implemented **GloVe word embeddings** to translate textual data into dense numerical vectors, capturing deep contextual relationships.
+* **Modeling:** Experimented with Logistic Regression, SVM, and Random Forest, ultimately deploying a Deep Learning model (`.h5`) for optimized inference.
+* **Serving:** Deployed the inference engine via a **Django** backend for real-time text analysis.
+
+### 🛠️ Tech Stack
+* **Machine Learning:** Python, TensorFlow/Keras, Scikit-Learn, GloVe, Pandas
+* **Backend:** Django
+* **Deployment:** Docker
+
+### 🚀 Local Setup (Using Docker)
+1. Clone the repository: `git clone https://github.com/Atharva11022/Sarcasm-detection.git`
+2. Download the `newModel_v2.h5` from the **Releases** tab and place it in the root directory.
+3. Build the image: `docker build -t sarcasm-engine .`
+4. Run the container: `docker run -p 8000:8000 sarcasm-engine`
+5. Access the web interface at `http://localhost:8000`
