@@ -13,9 +13,15 @@ A specialized text classification model integrated with a Django REST backend to
 * **Backend:** Django
 * **Deployment:** Docker
 
-### 🚀 Local Setup (Using Docker)
+## 🚀 Local Setup (Using Docker)
+
 ```bash
+# 1. Clone the repository
 git clone [https://github.com/Atharva11022/Sarcasm-detection.git](https://github.com/Atharva11022/Sarcasm-detection.git)
-# Download newModel_v2.h5 from Releases tab and place in root
+cd Sarcasm-detection
+
+# 2. Download newModel_v2.h5 from the Releases tab and place it in the root directory
+
+# 3. Build and run the Docker container
 docker build -t sarcasm-engine .
 docker run -p 8000:8000 sarcasm-engine
